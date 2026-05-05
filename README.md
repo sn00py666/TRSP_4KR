@@ -1,0 +1,14 @@
+# TRSP_4KR
+
+## Установка
+
+```bash
+/usr/bin/python3 -m pip install -r requirements.txt
+```
+
+## 9.1
+
+```bash
+cd task_9_1
+/usr/bin/python3 -m alembic upgrade head
+```
