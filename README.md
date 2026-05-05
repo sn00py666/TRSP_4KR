@@ -12,3 +12,10 @@
 cd task_9_1
 /usr/bin/python3 -m alembic upgrade head
 ```
+
+## 10.1
+
+```bash
+cd task_10_1
+/usr/bin/python3 -m pytest -q
+```
