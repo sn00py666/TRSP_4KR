@@ -26,3 +26,10 @@ cd task_10_1
 cd task_10_2
 /usr/bin/python3 -m pytest -q
 ```
+
+## 11.1
+
+```bash
+cd task_11_1
+/usr/bin/python3 -m pytest -q
+```
